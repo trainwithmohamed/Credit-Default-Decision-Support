@@ -1,0 +1,12 @@
+# data is large and licensed: never commit it (the app does not need it)
+data/
+# python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+# keep the trained model files, schema, threshold and report figures (the app needs them)
+!models/
+!reports/

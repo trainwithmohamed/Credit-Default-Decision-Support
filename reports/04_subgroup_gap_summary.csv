@@ -1,0 +1,4 @@
+,recall_gap_max_minus_min,auc_gap_max_minus_min,approval_rate_gap,adverse_impact_ratio
+CODE_GENDER,0.1615,0.0072,0.0959,0.8926
+AGE_band,0.4147,0.0409,0.2234,0.7686
+INCOME_band,0.0763,0.0239,0.0525,0.9412

@@ -1,0 +1,16 @@
+feature,plain name,mean |SHAP|,direction learned
+EXT_SOURCE_MEAN,average external credit score,0.3947,higher value -> lower risk
+CREDIT_ANNUITY_RATIO,loan length proxy (credit / annuity),0.1784,mixed / non-monotonic
+EXT_SOURCE_3,external credit score 3,0.1692,higher value -> lower risk
+AMT_GOODS_PRICE,price of the goods financed,0.163,higher value -> lower risk
+CODE_GENDER,gender,0.1217,highest-risk group: M; lowest-risk: F
+EXT_SOURCE_1,external credit score 1,0.094,higher value -> lower risk
+NAME_EDUCATION_TYPE,education level,0.0917,highest-risk group: Lower secondary; lowest-risk: Higher education
+EXT_SOURCE_2,external credit score 2,0.0916,higher value -> lower risk
+AMT_ANNUITY,yearly repayment amount,0.0852,higher value -> higher risk
+AMT_CREDIT,loan amount,0.0766,higher value -> higher risk
+DAYS_ID_PUBLISH,years since ID was issued,0.0703,longer time -> lower risk
+DAYS_EMPLOYED,years employed,0.066,longer time -> lower risk
+FLAG_OWN_CAR,owns a car,0.0657,highest-risk group: N; lowest-risk: Y
+NAME_FAMILY_STATUS,family status,0.0646,highest-risk group: Single / not married; lowest-risk: Married
+NAME_CONTRACT_TYPE,loan type,0.0577,highest-risk group: Cash loans; lowest-risk: Revolving loans

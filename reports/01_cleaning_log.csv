@@ -1,0 +1,9 @@
+issue,scope,action,justification
+Columns > 60% missing,16 columns,Dropped,Too little information; mostly building-description fields
+OWN_CAR_AGE missing,no-car applicants,Kept,Missingness is structural (no car)
+Remaining missing values,see section 6.1,Retained as NaN,Imputation must be fit on training data only -> Task 3
+Duplicate rows,0,None dropped,Only exact duplicates removed
+DAYS_EMPLOYED = 365243,placeholder,NaN + DAYS_EMPLOYED_ANOM flag,Impossible tenure; flag keeps the information
+XNA / Unknown labels,"{'CODE_GENDER': 4, 'NAME_FAMILY_STATUS': 2, 'ORGANIZATION_TYPE': 55374}",Set to NaN,Not real categories
+Types,object / flags / floats,category / int8 / float32,"Correct types, lower memory"
+Outliers,see section 6.4,Kept,"Plausible, skewed values; handled in Task 3 pipeline"

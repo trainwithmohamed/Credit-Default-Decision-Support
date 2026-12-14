@@ -1,0 +1,212 @@
+{
+  "high_risk_flagged_defaulter (TP)": {
+    "row_index_in_test": 10517,
+    "probability": 0.7272727272727273,
+    "outcome": "TP",
+    "reasons": [
+      {
+        "feature": "EXT_SOURCE_MEAN",
+        "label": "average external credit score",
+        "value": "0.06",
+        "shap": 0.9745240852244634,
+        "direction": "raises risk"
+      },
+      {
+        "feature": "EXT_SOURCE_3",
+        "label": "external credit score 3",
+        "value": "0.06",
+        "shap": 0.6900869754385147,
+        "direction": "raises risk"
+      },
+      {
+        "feature": "CREDIT_ANNUITY_RATIO",
+        "label": "loan length proxy (credit / annuity)",
+        "value": "12.61",
+        "shap": 0.41858819986091006,
+        "direction": "raises risk"
+      },
+      {
+        "feature": "EXT_SOURCE_2",
+        "label": "external credit score 2",
+        "value": "0.06",
+        "shap": 0.3224376117040064,
+        "direction": "raises risk"
+      },
+      {
+        "feature": "AMT_GOODS_PRICE",
+        "label": "price of the goods financed",
+        "value": "450,000",
+        "shap": 0.19037841376303774,
+        "direction": "raises risk"
+      }
+    ]
+  },
+  "low_risk_good_payer (TN)": {
+    "row_index_in_test": 621,
+    "probability": 0.0,
+    "outcome": "TN",
+    "reasons": [
+      {
+        "feature": "EXT_SOURCE_MEAN",
+        "label": "average external credit score",
+        "value": "0.7",
+        "shap": -0.7130612055663588,
+        "direction": "lowers risk"
+      },
+      {
+        "feature": "NAME_CONTRACT_TYPE",
+        "label": "loan type",
+        "value": "Revolving loans",
+        "shap": -0.5841900091702276,
+        "direction": "lowers risk"
+      },
+      {
+        "feature": "EXT_SOURCE_2",
+        "label": "external credit score 2",
+        "value": "0.78",
+        "shap": -0.47347649585200563,
+        "direction": "lowers risk"
+      },
+      {
+        "feature": "EXT_SOURCE_1",
+        "label": "external credit score 1",
+        "value": "0.71",
+        "shap": -0.26703590946125083,
+        "direction": "lowers risk"
+      },
+      {
+        "feature": "NAME_EDUCATION_TYPE",
+        "label": "education level",
+        "value": "Higher education",
+        "shap": -0.21425961537979876,
+        "direction": "lowers risk"
+      }
+    ]
+  },
+  "missed_defaulter (FN)": {
+    "row_index_in_test": 1813,
+    "probability": 0.07816277195809831,
+    "outcome": "FN",
+    "reasons": [
+      {
+        "feature": "REGION_RATING_CLIENT_W_CITY",
+        "label": "region rating (with city)",
+        "value": "3",
+        "shap": 0.16222747516195776,
+        "direction": "raises risk"
+      },
+      {
+        "feature": "EXT_SOURCE_MEAN",
+        "label": "average external credit score",
+        "value": "0.46",
+        "shap": 0.13471577442095048,
+        "direction": "raises risk"
+      },
+      {
+        "feature": "AMT_REQ_CREDIT_BUREAU_QRT",
+        "label": "amt req credit bureau qrt",
+        "value": "1",
+        "shap": -0.1321286077843966,
+        "direction": "lowers risk"
+      },
+      {
+        "feature": "DAYS_EMPLOYED",
+        "label": "years employed",
+        "value": "about 1.2 years",
+        "shap": 0.0943979231925116,
+        "direction": "raises risk"
+      },
+      {
+        "feature": "CODE_GENDER",
+        "label": "gender",
+        "value": "F",
+        "shap": -0.08851752520018427,
+        "direction": "lowers risk"
+      }
+    ]
+  },
+  "false_alarm (FP)": {
+    "row_index_in_test": 720,
+    "probability": 0.20611916264090174,
+    "outcome": "FP",
+    "reasons": [
+      {
+        "feature": "EXT_SOURCE_MEAN",
+        "label": "average external credit score",
+        "value": "0.06",
+        "shap": 1.0000173990596222,
+        "direction": "raises risk"
+      },
+      {
+        "feature": "EXT_SOURCE_2",
+        "label": "external credit score 2",
+        "value": "0.06",
+        "shap": 0.282522778221865,
+        "direction": "raises risk"
+      },
+      {
+        "feature": "AMT_CREDIT",
+        "label": "loan amount",
+        "value": "90,000",
+        "shap": -0.20539041354316076,
+        "direction": "lowers risk"
+      },
+      {
+        "feature": "CODE_GENDER",
+        "label": "gender",
+        "value": "M",
+        "shap": 0.1871645400204715,
+        "direction": "raises risk"
+      },
+      {
+        "feature": "DAYS_BIRTH",
+        "label": "age",
+        "value": "about 23.6 years",
+        "shap": -0.18194741445144402,
+        "direction": "lowers risk"
+      }
+    ]
+  },
+  "borderline_near_threshold": {
+    "row_index_in_test": 1578,
+    "probability": 0.15254237288135594,
+    "outcome": "TN",
+    "reasons": [
+      {
+        "feature": "EXT_SOURCE_MEAN",
+        "label": "average external credit score",
+        "value": "0.33",
+        "shap": 0.41197532244242274,
+        "direction": "raises risk"
+      },
+      {
+        "feature": "AMT_CREDIT",
+        "label": "loan amount",
+        "value": "50,940",
+        "shap": -0.2546018384016317,
+        "direction": "lowers risk"
+      },
+      {
+        "feature": "CODE_GENDER",
+        "label": "gender",
+        "value": "M",
+        "shap": 0.24776408613728632,
+        "direction": "raises risk"
+      },
+      {
+        "feature": "AMT_ANNUITY",
+        "label": "yearly repayment amount",
+        "value": "5,616",
+        "shap": -0.21476980555355696,
+        "direction": "lowers risk"
+      },
+      {
+        "feature": "CREDIT_ANNUITY_RATIO",
+        "label": "loan length proxy (credit / annuity)",
+        "value": "9.07",
+        "shap": -0.18939245361047122,
+        "direction": "lowers risk"
+      }
+    ]
+  }
+}

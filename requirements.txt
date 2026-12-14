@@ -1,0 +1,14 @@
+# Runtime requirements for the Streamlit app (Task 5).
+# IMPORTANT: the saved model files are Python pickles. They only load reliably with the SAME library versions
+# that trained them. Generate exact pins on the machine that ran notebooks 03/04:
+#       python scripts/pin_versions.py > requirements.txt
+# and commit the result before deploying.
+streamlit>=1.35
+pandas>=2.2
+numpy>=1.26
+scipy
+scikit-learn
+lightgbm
+shap
+joblib
+matplotlib
